@@ -101,6 +101,10 @@ IMAGE_TYPEDEP:sdcard = "ext4"
 # SECURE_BOOT = "yes" (enforced in image_types_nvt.bbclass / nvt_tool.py).
 MA35_ANTI_ROLLBACK_AB_BOOT ?= "0"
 
+# PSCI system reset method: "1" resets via WDT1 (M4 keeps running),
+# "0" resets the whole chip via SYS_IPRST0 (M4 is reset too).
+MA35_SYSTEM_RESET_WDT1 ?= "0"
+
 # Anti-rollback version counters; bump on release to block older images.
 # NOTE: OTP fuse bits can only be programmed (0->1), never reset.
 MA35_ARB_LINUX_VER ?= "0"

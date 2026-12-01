@@ -105,6 +105,10 @@ IMAGE_TYPEDEP:sdcard = "ext4"
 # Requires SECURE_BOOT = "yes".
 MA35_ANTI_ROLLBACK_AB_BOOT ?= "0"
 
+# PSCI system reset method: "1" resets via WDT1 (M4 keeps running),
+# "0" resets the whole chip via SYS_IPRST0 (M4 is reset too).
+MA35_SYSTEM_RESET_WDT1 ?= "0"
+
 # "1" (only with AB boot) makes U-Boot fix up /memory by DDR PID and add an
 # OP-TEE no-map reserved-memory node (optee_rmem=1, memargs cleared).
 # Requires DDR_AUTO_DETECT = "yes".
