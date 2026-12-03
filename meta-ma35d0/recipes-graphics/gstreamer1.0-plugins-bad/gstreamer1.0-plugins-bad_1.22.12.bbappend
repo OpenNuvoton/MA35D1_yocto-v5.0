@@ -17,5 +17,5 @@ SRC_URI += "file://0003-waylandsink-accept-dmabuf-formats-on-system-memory-caps.
 # formats are mapped (0005) and h264dec gets an "add-borders" letterbox
 # property (0006).
 SRC_URI += "file://0004-v4l2codecs-scaling-decoder-stepwise-sizes-S_FMT-from.patch \
-            file://0005-v4l2codecs-map-XRGB32-BGRx-and-RGB565-RGB16-for-PP-R.patch \
+            file://0005-v4l2codecs-map-XBGR32-BGRx-and-RGB565-RGB16-for-PP-R.patch \
             file://0006-v4l2codecs-h264dec-add-borders-property-letterbox-vi.patch"
