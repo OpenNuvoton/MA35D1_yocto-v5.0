@@ -19,3 +19,7 @@ SRC_URI += "file://0003-waylandsink-accept-dmabuf-formats-on-system-memory-caps.
 SRC_URI += "file://0004-v4l2codecs-scaling-decoder-stepwise-sizes-S_FMT-from.patch \
             file://0005-v4l2codecs-map-XBGR32-BGRx-and-RGB565-RGB16-for-PP-R.patch \
             file://0006-v4l2codecs-h264dec-add-borders-property-letterbox-vi.patch"
+
+# Canvas mode of h264dec: composes the picture into a cell of a shared canvas
+# when downstream (the nucanvas element) answers the "nucanvas/cell" query.
+SRC_URI += "file://0007-v4l2codecs-h264dec-canvas-mode-compose-into-a-cell-of-a-shared-canvas.patch"
